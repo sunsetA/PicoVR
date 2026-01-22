@@ -1,0 +1,9 @@
+/.vs
+Library
+obj
+*.vsidx
+*.log
+/Library/
+/Temp/
+/.meta
+*.meta
