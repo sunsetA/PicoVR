@@ -13,8 +13,8 @@ public class Shooter : MonoBehaviour
     public void Shoot() 
     {
         //
-        var tween=tween
-        var value = wire.SetBlendShapeWeight(0,);
+        //var tween=tween
+        //var value = wire.SetBlendShapeWeight(0,);
 
     }
 }

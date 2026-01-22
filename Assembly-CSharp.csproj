@@ -240,11 +240,15 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\Daga Studio&apos;s Racing Circuits\Platforms\Mobile\_Shaders\Vertex Alpha_M.shader" />
+    <None Include="Assets\RealisticCars_HD\RealisticCar02_HD\Prefabs\Wheels\ReadMe.txt" />
     <None Include="Assets\BNG Framework\Integrations\Curved UI\Instructions.txt" />
+    <None Include="Assets\RealisticCars_HD\RealisticCar02_HD\README.txt" />
     <None Include="Assets\Daga Studio&apos;s Racing Circuits\Platforms\Mobile\_Shaders\Vertex Alpha Blend_M.shader" />
     <None Include="Assets\BNG Framework\Materials\ColumnGlowShaderLicense.txt" />
     <None Include="Assets\Daga Studio&apos;s Racing Circuits\Platforms\Mobile\_Shaders\AudienceBi_M.shader" />
     <None Include="Assets\BNG Framework\HandPoser\Third-Party Notices.txt" />
+    <None Include="Assets\RealisticCars_HD\RealisticCar02_HD\Prefabs\Car02_Driving\ReadMe.txt" />
+    <None Include="Assets\RealisticCars_HD\RealisticCar02_HD\Meshes\ReadMe.txt" />
     <None Include="Assets\BNG Framework\Textures\particleTextures.txt" />
     <None Include="Assets\Daga Studio&apos;s Racing Circuits\CommonFiles\Car\CrossPlatformInput\CrossPlatformInputGuidelines.txt" />
     <None Include="Assets\BNG Framework\Fonts\license.txt" />
@@ -267,6 +271,7 @@
     <None Include="Assets\Daga Studio&apos;s Racing Circuits\Platforms\Mobile\_Shaders\Alpha_M.shader" />
     <None Include="Assets\Daga Studio&apos;s Racing Circuits\Platforms\HighEnd\_Shaders\Standard MR.shader" />
     <None Include="Assets\Daga Studio&apos;s Racing Circuits\Platforms\HighEnd\_Shaders\Emissions.shader" />
+    <None Include="Assets\RealisticCars_HD\RealisticCar02_HD\Prefabs\Car02_Static\ReadMe.txt" />
     <None Include="Assets\Daga Studio&apos;s Racing Circuits\Platforms\HighEnd\_Shaders\Screens.shader" />
     <None Include="Assets\BNG Framework\Integrations\Invector\Instructions.txt" />
     <None Include="Assets\Confetti FX\Readme.txt" />
